@@ -17,21 +17,21 @@ class Login_School:
     
     StudentAdmission_locator = '//*[@id="single-spa-application:@admin/admin"]/admin-root/admin-admin/nz-layout/nz-layout/nz-content/admin-students-information/div/ul/a'
     
-    AdmissionForm_locator = '//*[@id="cdk-overlay-18"]/div/ul/li[1]/span'
+    AdmissionForm_locator = '//*[@id="cdk-overlay-0"]/div/ul/li[1]'
     
     StudentName_locator = '//*[@id="single-spa-application:@admin/admin"]/admin-root/admin-admin/nz-layout/nz-layout/nz-content/admin-students-information/admin-admission-form/div/form/div[1]/div[2]/div/div[1]/nz-form-item/nz-form-control/div/div/input'
     
-    StudentGender_locator = '//*[@id="gender"]/nz-select-top-control/nz-select-search/input'
+    StudentGender_locator = '//*[@id="gender"]/nz-select-top-control/nz-select-search'
     
     StudentDOB_locator = '//*[@id="single-spa-application:@admin/admin"]/admin-root/admin-admin/nz-layout/nz-layout/nz-content/admin-students-information/admin-admission-form/div/form/div[1]/div[2]/div/div[3]/nz-form-item/nz-form-control/div/div/nz-date-picker/div/input'
     
-    StudentSTD_locator = '//*[@id="standard"]/nz-select-top-control/nz-select-search/input'
+    StudentSTD_locator = '//*[@id="standard"]/nz-select-top-control'
     
-    VI_STD_locator = '//*[@id="cdk-overlay-20"]/nz-option-container/div/cdk-virtual-scroll-viewport/div[1]/nz-option-item[4]/div'
+    VI_STD_locator = '//*[@id="cdk-overlay-0"]/nz-option-container/div/cdk-virtual-scroll-viewport/div[1]/nz-option-item[4]'
     
-    StudentLang_locator = '//*[@id="language"]/nz-select-top-control/nz-select-search/input'
+    StudentLang_locator = '//*[@id="language"]/nz-select-top-control/nz-select-search'
     
-    TamilLang_locator = '//*[@id="language"]/nz-select-top-control/nz-select-search/input'
+    TamilLang_locator = '//*[@id="cdk-overlay-1"]/nz-option-container/div/cdk-virtual-scroll-viewport/div[1]/nz-option-item[1]'
     
     Student_Email_locator = '//*[@id="single-spa-application:@admin/admin"]/admin-root/admin-admin/nz-layout/nz-layout/nz-content/admin-students-information/admin-admission-form/div/form/div[1]/div[2]/div/div[6]/nz-form-item/nz-form-control/div/div/input'
     
