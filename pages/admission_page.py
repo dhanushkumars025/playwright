@@ -10,7 +10,7 @@ class AdmissionPage:
         self.page.get_by_role("textbox", name="MEDISEP number").fill(medisep_no)
         self.page.get_by_role("button", name="Search").click()
         self.page.get_by_role("button", name="PHASE 2").click()
-        self.page.locator(f"text=UHID{medisep_no}-").nth(1).click()
+        self.page.locator(f"text=UHID{medisep_no}-").nth(2).click()
         self.page.get_by_role("button", name="REGISTER PATIENT").click()
         # self.page.wait_for_load_state("load")
 
