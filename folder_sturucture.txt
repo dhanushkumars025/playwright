@@ -1,0 +1,38 @@
+playwright_framework/
+│
+├── config/
+│   ├── credentials.py
+│ 
+|
+├── locators/
+│   ├── common ----login_locators.py
+│   ├── hospital_locators.py
+│   ├── tpa_locators.py
+|   
+|
+├── pages/
+│   ├── common ---login_page.py
+│   ├── base_page.py
+│   ├── smoke_test_pages.py
+│   
+│
+├── utils/
+│   ├── runtime_context.py
+│  
+│
+├── testscripts/
+│   ├── smoke_testscripts.py
+│   ├── multidatasets_testscripts.py
+│
+├── testdata/
+│   ├── medisep_data.py
+│
+├── variables/
+│   ├── global_variables.py
+│
+├── conftest.py
+├── pytest.ini
+└── requirements.txt
+
+
+to run the script: pytest -s .\testscripts\smoke_testscripts.py

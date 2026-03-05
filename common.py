@@ -1,1 +1,0 @@
-regno=None
